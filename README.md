@@ -1,11 +1,14 @@
 
 <!--
-  FITSUM ZERIHUN | TERMINAL-STYLE GITHUB PROFILE
+  FITSUM ZERIHUN | GITHUB PROFILE
   Cybersecurity | Malware Research | Reverse Engineering | Software Engineering
+
+  GitHub: https://github.com/Fitsa2424
+  Neofetch: https://github.com/jeantimex/neofetch-profile
 -->
 
 <!-- ============================================== -->
-<!-- NEOfetch STYLE PROFILE CARD (AUTO DARK/LIGHT)  -->
+<!-- NEOfetch PROFILE CARD - AUTO DARK/LIGHT        -->
 <!-- ============================================== -->
 
 <p align="center">
@@ -24,212 +27,289 @@
 </p>
 
 <!-- ============================================== -->
-<!-- TERMINAL-STYLE ABOUT SECTION (YAML)            -->
+<!-- HEADER                                         -->
 <!-- ============================================== -->
 
+<h1 align="center">Fitsum Zerihun</h1>
+
+<h3 align="center">
+  Cybersecurity Student | Malware Research | Software Engineering
+</h3>
+
+<p align="center">
+  <a href="https://github.com/Fitsa2424">
+    <img src="https://img.shields.io/badge/GitHub-Fitsa2424-181717?style=flat-square&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/fitsum-zerihun-89aab02a9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+  </a>
+  <a href="https://codewithfitse.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00A86B?style=flat-square&logo=vercel" />
+  </a>
+</p>
+
+---
+
+<!-- ============================================== -->
+<!-- ABOUT ME                                       -->
+<!-- ============================================== -->
+
+## `$ whoami`
+
+I'm **Fitsum Zerihun**, a Computer Science undergraduate, cybersecurity enthusiast, and full-stack developer.
+
+My primary interest is understanding how software works beneath the surface, particularly through malware analysis, reverse engineering, binary exploitation, and low-level systems programming.
+
+Alongside cybersecurity, I develop software applications and explore the intersection between software engineering and security.
+
+I enjoy breaking down complex systems, understanding their internals, and discovering how they can be secured.
+
+**My philosophy:** Understand the system, understand how it breaks, and understand how to secure it.
+
+---
+
+<!-- ============================================== -->
+<!-- SYSTEM PROFILE                                 -->
+<!-- ============================================== -->
+
+## `$ cat about.yaml`
+
 ```yaml
-# $ cat about.yaml
+identity:
+  name: "Fitsum Zerihun"
+  username: "Fitsa2424"
+  location: "Ethiopia"
+  education: "Computer Science Undergraduate"
 
-# ---------------------------------------------
-# SYSTEM PROFILE
-# ---------------------------------------------
+  roles:
+    - "Cybersecurity Student"
+    - "Full-Stack Developer"
+    - "Aspiring Malware Researcher"
 
-name: "Fitsum Zerihun"
-username: "Fitsa2424"
-role: "Cybersecurity Student & Full-Stack Developer"
-specialization: "Malware Analysis & Reverse Engineering"
-education: "Computer Science Undergraduate"
-location: "Ethiopia"
+  primary_interest:
+    - "Malware Analysis"
+    - "Reverse Engineering"
+    - "Binary Exploitation"
+
+  secondary_interest:
+    - "Software Engineering"
+    - "Web Application Security"
+    - "Backend Development"
 
 environment:
-  os: "Arch Linux"
+  operating_system: "Arch Linux"
   shell: "Zsh"
+  window_manager: "Hyprland"
   editors:
     - "Neovim"
     - "VS Code"
 
-# ---------------------------------------------
-# CORE INTERESTS
-# ---------------------------------------------
+currently:
+  learning:
+    - "x86/x64 Assembly"
+    - "Windows Internals"
+    - "Dynamic Malware Analysis"
+    - "Exploit Development"
 
-interests:
-  primary:
-    - "Malware Analysis"
-    - "Reverse Engineering"
-    - "Binary Exploitation"
-    - "Low-Level Systems"
-    - "Software Security"
+  building:
+    - "Security Research Tools"
+    - "Software Applications"
+    - "CTF Projects"
 
-  secondary:
-    - "Full-Stack Development"
-    - "Backend Engineering"
-    - "Network Security"
-    - "Operating Systems"
-
-# ---------------------------------------------
-# TECHNOLOGIES
-# ---------------------------------------------
-
-languages:
-  - "C"
-  - "C++"
-  - "Python"
-  - "JavaScript"
-
-security_tools:
-  - "Ghidra"
-  - "IDA Pro"
-  - "GDB"
-  - "Burp Suite"
-  - "Nmap"
-  - "Wireshark"
-  - "JADX"
-  - "Frida"
-
-development:
-  - "HTML"
-  - "CSS"
-  - "Node.js"
-  - "Git"
-
-# ---------------------------------------------
-# CURRENT FOCUS
-# ---------------------------------------------
-
-learning:
-  - "x86/x64 Assembly"
-  - "Advanced Reverse Engineering"
-  - "Dynamic Malware Analysis"
-  - "Windows Internals"
-  - "Exploit Development"
-
-building:
-  - "Security Research Tools"
-  - "Full-Stack Applications"
-  - "CTF Projects"
-  - "Low-Level Programming Projects"
-
-# ---------------------------------------------
-# CONNECT
-# ---------------------------------------------
-
-github: "github.com/Fitsa2424"
-linkedin: "in/fitsum-zerihun-89aab02a9"
-website: "codewithfitse.vercel.app"
-telegram: "@Kernel1X"
+mindset: "AI as a weapon, not a wheelchair."
 ```
 
+---
+
 <!-- ============================================== -->
-<!-- PROFESSIONAL SUMMARY                           -->
+<!-- TECH STACK                                     -->
 <!-- ============================================== -->
 
-## `whoami`
+## `$ ls ./tech-stack`
 
-I'm Fitsum Zerihun, a Computer Science undergraduate, cybersecurity enthusiast, and full-stack developer.
+### Programming Languages
 
-My primary interest lies in understanding how software works beneath the surface, particularly through malware analysis, reverse engineering, binary exploitation, and low-level systems programming.
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
+</p>
 
-Alongside cybersecurity, I build software applications and explore how engineering principles can be used to develop secure and reliable systems.
+### Cybersecurity & Reverse Engineering
 
-I believe in understanding systems, not just using them.
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,linux" />
+</p>
+
+![Ghidra](https://img.shields.io/badge/Ghidra-000000?style=flat-square)
+![IDA Pro](https://img.shields.io/badge/IDA_Pro-252525?style=flat-square)
+![GDB](https://img.shields.io/badge/GDB-000000?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+
+### Software Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,github,vscode" />
+</p>
+
+### Operating Systems & Virtualization
+
+<p>
+  <img src="https://skillicons.dev/icons?i=arch,kali,linux" />
+</p>
+
+- Arch Linux
+- Kali Linux
+- Windows
+- QEMU / KVM
+- Virtual Machines
+
+---
 
 <!-- ============================================== -->
 <!-- CURRENT FOCUS                                  -->
 <!-- ============================================== -->
 
-## `cat /proc/current_focus`
+## `$ cat /proc/current_focus`
 
-- Malware Analysis & Reverse Engineering
-- x86/x64 Architecture and Assembly
-- Binary Exploitation
-- Linux and Windows Internals
-- Web Application Security
-- Full-Stack Software Development
+| Area | Focus |
+|---|---|
+| Malware Research | Static and dynamic malware analysis |
+| Reverse Engineering | Ghidra, IDA, GDB |
+| Binary Exploitation | x86/x64, assembly, memory analysis |
+| Web Security | OWASP, SQLi, IDOR, file uploads |
+| Software Engineering | Full-stack and backend development |
+| Systems | Linux, Windows internals |
+
+### Currently Learning
+
+- x86/x64 Assembly and computer architecture
+- Advanced reverse engineering
+- Windows internals
+- Dynamic malware analysis
+- Exploit development
+
+---
 
 <!-- ============================================== -->
 <!-- PROJECTS                                       -->
 <!-- ============================================== -->
 
-## `ls ./projects`
+## `$ ls ./projects`
 
-| Project | Description |
-|---|---|
-| RC4 File Encryptor | Python-based file encryption implementation |
-| Reverse Engineering Labs | Binary analysis and crackme challenges |
-| Web Security Labs | SQL Injection, IDOR, file upload and path traversal |
-| CTF Challenges | Reverse engineering, cryptography and exploitation |
+| Project | Description | Technologies |
+|---|---|---|
+| RC4 File Encryptor | File encryption implementation | Python |
+| Reverse Engineering Labs | Binary analysis and crackme challenges | Ghidra, GDB, Assembly |
+| Web Security Labs | Practical web vulnerability research | Burp Suite |
+| CTF Challenges | Reverse engineering, cryptography and exploitation | Python, Linux |
+
+---
 
 <!-- ============================================== -->
-<!-- EXPERIENCE & ACHIEVEMENTS                      -->
+<!-- EXPERIENCE AND ACHIEVEMENTS                    -->
 <!-- ============================================== -->
 
-## `cat ./experience.log`
+## `$ cat ./experience.log`
 
 ```text
-[+] Cyber Talent Center 2025
-    Cybersecurity Bootcamp - Team Leader
+[+] CYBER TALENT CENTER 2025
+    Cybersecurity Bootcamp
+    Team Leader
 
-[+] TryHackMe Advent of Cyber 2025
+[+] TRYHACKME ADVENT OF CYBER 2025
     Top 15% - Hacker
 
-[+] Tibeb CTF
+[+] TIBEB CTF
     KernelX Team Leader
     Top 10 Placement
 
-[+] INSA Cybersecurity Training
-    Malware Development & Reverse Engineering
+[+] INSA CYBERSECURITY TRAINING
+    Malware Development
+    Reverse Engineering
 
-[+] Cisco Networking Academy
+[+] CISCO NETWORKING ACADEMY
     Linux Essentials
     Python Essentials
     Network Security
     CyberOps
 ```
 
+---
+
 <!-- ============================================== -->
 <!-- GITHUB STATISTICS                              -->
 <!-- ============================================== -->
 
-## `github --stats`
+## `$ github --stats`
 
 <p align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Fitsa2424&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
-    alt="GitHub Statistics"
-  />
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fitsa2424&layout=compact&theme=transparent&hide_border=true"
-    alt="Top Programming Languages"
-  />
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api?username=Fitsa2424&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
+      alt="Fitsum's GitHub Statistics"
+    />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img
+      height="165"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fitsa2424&layout=compact&theme=transparent&hide_border=true"
+      alt="Top Programming Languages"
+    />
+  </a>
 </p>
 
-<!-- ============================================== -->
-<!-- SOCIAL LINKS                                   -->
-<!-- ============================================== -->
-
-## `connect --with-me`
-
 <p align="center">
-  <a href="https://github.com/Fitsa2424">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/fitsum-zerihun-89aab02a9">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://codewithfitse.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://t.me/Kernel1X">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com?user=Fitsa2424&theme=transparent&hide_border=true"
+      alt="GitHub Contribution Streak"
+    />
   </a>
 </p>
 
 ---
 
+<!-- ============================================== -->
+<!-- CONNECT                                        -->
+<!-- ============================================== -->
+
+## `$ connect --with-me`
+
 <p align="center">
-  <i>"Understand the system. Understand how it breaks. Understand how to secure it."</i>
+  <a href="https://github.com/Fitsa2424">
+    <img src="https://img.shields.io/badge/GitHub-Fitsa2424-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/fitsum-zerihun-89aab02a9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://codewithfitse.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00A86B?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://t.me/Kernel1X">
+    <img src="https://img.shields.io/badge/Telegram-@Kernel1X-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<!-- ============================================== -->
+<!-- FOOTER                                         -->
+<!-- ============================================== -->
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=Fitsa2424&label=PROFILE%20VIEWS&color=166534&style=flat-square"
+    alt="Profile Views"
+  />
+</p>
+
+<p align="center">
+  <i>
+    "Understand the system. Understand how it breaks.
+    Understand how to secure it."
+  </i>
 </p>
 
 <p align="center">
