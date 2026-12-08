@@ -1,0 +1,165 @@
+
+{
+  "image": "https://raw.githubusercontent.com/Fitsa2424/Fitsa2424/main/image.png",
+  "coloredImage": true,
+  "imageScale": 1,
+  "sections": [
+    {
+      "title": "{{username}}@nightabyss",
+      "fields": [
+        {
+          "key": "Name",
+          "value": "Fitsum Zerihun"
+        },
+        {
+          "key": "Role",
+          "value": "Cybersecurity Student"
+        },
+        {
+          "key": "Profession",
+          "value": "Full-Stack Developer"
+        },
+        {
+          "key": "Specialization",
+          "value": "Malware Analysis & RE"
+        },
+        {
+          "key": "Location",
+          "value": "Ethiopia"
+        },
+        {
+          "key": "OS",
+          "value": "Arch Linux"
+        },
+        {
+          "key": "Shell",
+          "value": "Zsh"
+        },
+        {
+          "key": "Editor",
+          "value": "Neovim / VS Code"
+        }
+      ]
+    },
+    {
+      "title": "- Security Research",
+      "fields": [
+        {
+          "key": "Primary Focus",
+          "value": "Reverse Engineering"
+        },
+        {
+          "key": "Research",
+          "value": "Malware Analysis"
+        },
+        {
+          "key": "Architecture",
+          "value": "x86 / x64"
+        },
+        {
+          "key": "Exploitation",
+          "value": "Binary / Web"
+        },
+        {
+          "key": "Tools",
+          "value": "Ghidra, IDA, GDB"
+        }
+      ]
+    },
+    {
+      "title": "- Development",
+      "fields": [
+        {
+          "key": "Languages",
+          "value": "C, C++, Python, JavaScript"
+        },
+        {
+          "key": "Frontend",
+          "value": "HTML, CSS, JavaScript"
+        },
+        {
+          "key": "Backend",
+          "value": "Node.js"
+        },
+        {
+          "key": "Environment",
+          "value": "Linux / Git"
+        }
+      ]
+    },
+    {
+      "title": "- Current Objectives",
+      "fields": [
+        {
+          "key": "Learning",
+          "value": "Assembly & Windows Internals"
+        },
+        {
+          "key": "Exploring",
+          "value": "Malware Development"
+        },
+        {
+          "key": "Building",
+          "value": "Security Research Tools"
+        }
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        {
+          "key": "GitHub",
+          "value": "Fitsa2424"
+        },
+        {
+          "key": "LinkedIn",
+          "value": "Fitsum Zerihun"
+        },
+        {
+          "key": "Website",
+          "value": "codewithfitse.vercel.app"
+        },
+        {
+          "key": "Telegram",
+          "value": "@Kernel1X"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "title": "- GitHub Statistics",
+    "rows": [
+      {
+        "left": {
+          "key": "Repositories",
+          "value": "{{repos}}"
+        },
+        "right": {
+          "key": "Stars",
+          "value": "{{stars}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Followers",
+          "value": "{{followers}}"
+        },
+        "right": {
+          "key": "Following",
+          "value": "{{following}}"
+        }
+      },
+      {
+        "left": {
+          "key": "Commits",
+          "value": "{{commits}}"
+        },
+        "right": {
+          "key": "Forks",
+          "value": "{{forks}}"
+        }
+      },
+      "loc"
+    ]
+  }
+}
